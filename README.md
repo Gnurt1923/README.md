@@ -1,4 +1,3 @@
-# README.md
 <h1 align="center">👋 Hi, I'm Trần Quốc Trung</h1>
 
 <p align="center">
