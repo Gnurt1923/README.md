@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  📧 gnurt1923@gmail.com • 📞 0377 031 836
+  📧 gnurt19203@gmail.com • 📞 0377 031 836
 </p>
 
 <p align="center">
